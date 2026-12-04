@@ -1,0 +1,44 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/admin",
+      "destination": "/admin/index.html"
+    },
+    {
+      "source": "/services/outdoor",
+      "destination": "/services/outdoor/index.html"
+    },
+    {
+      "source": "/services/wedding",
+      "destination": "/services/wedding/index.html"
+    },
+    {
+      "source": "/services/babyshower",
+      "destination": "/services/babyshower/index.html"
+    },
+    {
+      "source": "/services/model",
+      "destination": "/services/model/index.html"
+    },
+    {
+      "source": "/services/candidvideo",
+      "destination": "/services/candidvideo/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/admin/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
+  ]
+}

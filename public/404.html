@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#111111">
+  <title>404 — Out of Focus | MA4 Photography</title>
+  <link rel="icon" type="image/jpeg" href="/img/Logo-square.jpg">
+  <style>
+    :root{color-scheme:dark;--gold:#ffc800;--ink:#101012;--muted:#a6a6ad;font-family:Jost,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    *{box-sizing:border-box}body{margin:0;min-width:0;background:var(--ink);color:#fff}a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid var(--gold);outline-offset:5px}
+    .shell{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;position:relative;isolation:isolate;overflow:hidden;padding:clamp(20px,4vw,60px);background:radial-gradient(ellipse at 50% 36%,#312b1c 0%,#15151a 38%,#101012 74%)}
+    .shell::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse,#000,transparent 76%)}
+    .top,.bottom{width:100%;max-width:1280px;margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:inline-flex;align-items:center;gap:11px;font-weight:750;font-size:13px;letter-spacing:.12em;text-transform:uppercase}.brand img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:1px solid #ffffff24}.brand small{display:block;font-size:9px;letter-spacing:.24em;color:var(--muted);font-weight:500;margin-top:3px}
+    .status{display:flex;align-items:center;gap:8px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#bcbcc4;white-space:nowrap}.dot{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 13px #ffc80080;animation:pulse 2.8s ease-in-out infinite}
+    main{flex:1;display:flex;align-items:center;justify-content:center;padding:clamp(26px,6vh,70px) 0;text-align:center}.content{width:min(100%,780px);animation:arrive .85s cubic-bezier(.2,.75,.2,1) both}
+    .eyebrow{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--gold);font-size:10px;letter-spacing:.28em;font-weight:650;text-transform:uppercase}.eyebrow::before,.eyebrow::after{content:"";width:26px;height:1px;background:#ffc80070}
+    .viewfinder{position:relative;margin:24px auto 26px;width:min(100%,660px);padding:clamp(22px,4vw,42px) clamp(12px,3vw,28px);isolation:isolate}.corner{position:absolute;width:24px;height:24px;border-color:#ffc80091;border-style:solid;border-width:0;pointer-events:none}.tl{top:0;left:0;border-top-width:2px;border-left-width:2px}.tr{top:0;right:0;border-top-width:2px;border-right-width:2px}.bl{bottom:0;left:0;border-bottom-width:2px;border-left-width:2px}.br{bottom:0;right:0;border-bottom-width:2px;border-right-width:2px}
+    .camera-info{display:flex;justify-content:space-between;gap:6px;position:absolute;top:7px;left:35px;right:35px;color:#8f8f98;font-size:9px;letter-spacing:.16em;font-variant-numeric:tabular-nums}.camera-bottom{top:auto;bottom:7px}.scan{height:1px;position:absolute;left:10px;right:10px;top:18%;background:linear-gradient(90deg,transparent,#ffc80070,transparent);box-shadow:0 0 18px #ffc80024;animation:scan 5s ease-in-out infinite;pointer-events:none;z-index:2}
+    .digits{display:flex;justify-content:center;align-items:center;gap:clamp(3px,2.8vw,27px);line-height:.9;font-size:clamp(94px,26vw,240px);font-weight:900;letter-spacing:-.09em;user-select:none}.digit{color:#f6f4ef;text-shadow:0 12px 45px #0007;display:block;animation:digit-in .9s .1s both}.digit:last-child{animation-delay:.2s}
+    .lens{position:relative;display:grid;place-items:center;flex:0 0 auto;width:.76em;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle,#29292e 0px,#29292e 2px,#17171a 3px,#17171a 5px);border:1px solid #ffffff26;box-shadow:0 16px 50px #000b,0 0 40px #ffc80012;animation:lens-in 1.05s .12s both}.lens::before{content:"";position:absolute;inset:8%;border:1px solid #ffc80091;border-radius:50%;box-shadow:inset 0 0 12px #ffc80022}.lens svg{width:76%;height:76%;overflow:visible}.aperture{transform-origin:100px 100px;animation:rotate 16s linear infinite}.glass{position:absolute;inset:27%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#baa14e55,transparent 27%),radial-gradient(circle at 55% 65%,#43516c66,#0b0c0f 62%);border:1px solid #ffffff20;box-shadow:inset 0 0 18px #000;animation:focus 5s ease-in-out infinite}.glass::after{content:"";position:absolute;inset:31%;border:1px solid #ffc80075;border-radius:50%;box-shadow:0 0 15px #ffc80025}
+    h1{margin:0;font-size:clamp(32px,6vw,68px);font-weight:800;line-height:1.05;letter-spacing:-.055em}h1 span{color:var(--gold)}.desc{margin:18px auto 0;max-width:420px;color:#b9b9c0;font-size:clamp(14px,2vw,16px);line-height:1.7}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 23px;border-radius:8px;font-size:14px;font-weight:700;transition:transform .2s,background .2s,box-shadow .2s}.btn:hover{transform:translateY(-3px)}.primary{background:var(--gold);color:#111;box-shadow:0 8px 26px #ffc80020}.primary:hover{background:#ffdc51;box-shadow:0 12px 30px #ffc80038}.secondary{border:1px solid #ffffff28;background:#ffffff08;color:#f3f3f5}.secondary:hover{background:#ffffff16}.btn svg{width:18px;height:18px;flex:none}
+    .bottom{padding-top:16px;border-top:1px solid #ffffff12;font-size:11px;color:#9898a2;letter-spacing:.04em}.bottom a:hover{color:var(--gold)}.bottom .frame{font-size:9px;letter-spacing:.2em;text-transform:uppercase}
+    @keyframes arrive{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}@keyframes digit-in{from{opacity:0;transform:translateY(14px);filter:blur(8px)}to{opacity:1;transform:none;filter:blur(0)}}@keyframes lens-in{from{opacity:0;transform:scale(.8) rotate(-18deg)}to{opacity:1;transform:none}}@keyframes rotate{to{transform:rotate(360deg)}}@keyframes focus{0%,100%{transform:scale(1)}50%{transform:scale(.92)}}@keyframes scan{0%,100%{top:18%;opacity:.35}50%{top:82%;opacity:1}}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+    @media(max-width:480px){.shell{padding:22px 18px}.brand{font-size:11px;gap:8px}.brand img{width:35px;height:35px}.brand small{font-size:8px}.status{font-size:9px;letter-spacing:.1em}.viewfinder{margin-block:20px;padding:29px 13px}.digits{font-size:clamp(86px,26vw,126px);gap:8px}.corner{width:18px;height:18px}.camera-info{left:26px;right:26px;font-size:8px}.actions{gap:10px;margin-top:25px}.btn{flex:1 1 130px;padding:12px 13px;font-size:13px}.bottom{font-size:10px}.bottom .frame{display:none}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.scan{display:none}.btn:hover{transform:none}}
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="top">
+      <a class="brand" href="/" aria-label="MA4 Photography home"><img src="/img/Logo-square.jpg" alt="" width="42" height="42"><span>MA4 Photography<small>Capture the moment</small></span></a>
+      <span class="status"><i class="dot" aria-hidden="true"></i> Frame lost</span>
+    </header>
+    <main>
+      <section class="content" aria-labelledby="error-title">
+        <div class="eyebrow">Error 404 · Page not found</div>
+        <div class="viewfinder" aria-hidden="true">
+          <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i><div class="scan"></div>
+          <div class="camera-info"><span>AF-S</span><span>NO SIGNAL</span></div>
+          <div class="digits"><span class="digit">4</span><div class="lens">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <defs><linearGradient id="blade" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#57534a"/><stop offset="1" stop-color="#24242a"/></linearGradient><path id="petal" d="M100 6 A94 94 0 0 1 181.4 53 L119 64 L78 52 Z"/></defs>
+              <circle cx="100" cy="100" r="97" fill="#151519" stroke="#77715c" stroke-width="1.5"/>
+              <g class="aperture" fill="url(#blade)" stroke="#a0946e" stroke-width=".9" stroke-linejoin="round"><use href="#petal"/><use href="#petal" transform="rotate(60 100 100)"/><use href="#petal" transform="rotate(120 100 100)"/><use href="#petal" transform="rotate(180 100 100)"/><use href="#petal" transform="rotate(240 100 100)"/><use href="#petal" transform="rotate(300 100 100)"/></g>
+              <circle cx="100" cy="100" r="43" fill="#090a0e" stroke="#ffc80070"/>
+            </svg><div class="glass"></div>
+          </div><span class="digit">4</span></div>
+          <div class="camera-info camera-bottom"><span>1/125 &nbsp; F2.8</span><span>ISO 400</span></div>
+        </div>
+        <h1 id="error-title">Lost in <span>focus.</span></h1>
+        <p class="desc">Looks like this frame is missing. The page you’re looking for may have moved or no longer exists. Let’s get you back to the perfect shot.</p>
+        <div class="actions">
+          <a class="btn primary" href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7M5 12h14"/></svg>Back to Home</a>
+          <a class="btn secondary" href="/#services">Explore Services<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h4l2-3h4l2 3h4a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z"/><circle cx="12" cy="13" r="3"/></svg></a>
+        </div>
+      </section>
+    </main>
+    <footer class="bottom"><span>© MA4 Photography</span><span class="frame">Every frame tells a story</span><a href="/#contact">Contact us ↗</a></footer>
+  </div>
+</body>
+</html>
